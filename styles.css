@@ -1,0 +1,89 @@
+
+    /* Fondo estilo nocturno urbano */
+    body {
+        font-family: 'Orbitron', sans-serif;
+        background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        color: #fff;
+    }
+
+    /* Contenedor con estilo neón */
+    .container {
+        background: rgba(0, 0, 0, 0.8);
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 0 20px #ff004f, 0 0 40px #00ffff;
+        width: 350px;
+        text-align: center;
+        border: 2px solid #ff004f;
+    }
+
+    h2 {
+        margin-bottom: 20px;
+        font-size: 28px;
+        color: #00ffff;
+        text-shadow: 0 0 10px #00ffff, 0 0 20px #ff004f;
+    }
+
+    input {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border: none;
+        border-radius: 8px;
+        outline: none;
+        background: #1c1c1c;
+        color: #fff;
+        font-size: 16px;
+        box-shadow: inset 0 0 5px #ff004f, inset 0 0 10px #00ffff;
+    }
+
+    input::placeholder {
+        color: #aaa;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border: none;
+        border-radius: 8px;
+        background: linear-gradient(90deg, #ff004f, #00ffff);
+        color: #000;
+        font-weight: bold;
+        font-size: 16px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 0 10px #ff004f, 0 0 20px #00ffff;
+    }
+
+    button:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 20px #ff004f, 0 0 30px #00ffff;
+    }
+
+    .message {
+        color: #ff004f;
+        font-size: 14px;
+        text-align: center;
+        text-shadow: 0 0 5px #ff004f;
+    }
+
+    a {
+        display: block;
+        margin-top: 15px;
+        color: #00ffff;
+        text-decoration: none;
+        font-weight: bold;
+        text-shadow: 0 0 5px #00ffff;
+    }
+
+    a:hover {
+        color: #ff004f;
+        text-shadow: 0 0 10px #ff004f, 0 0 20px #00ffff;
+    }
+

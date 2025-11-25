@@ -1,0 +1,48 @@
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>◤9◢◤1◢◤1◢</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Audiowide&family=Pricedown&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- VIDEO INTRO (en bucle) -->
+  <video id="introVideo" class="bg-video" autoplay muted playsinline loop>
+    <source src="vyi/LUCES DE POLICIA DESENFOCADAS _ Recursos para Videos _ Videos SIN COPYRIGHT - Videos Sin Copyright (1080p, h264).mp4" type="video/mp4">
+    Tu navegador no soporta video
+  </video>
+
+  <!-- VIDEO DEL MENÚ -->
+  <video id="menuVideo" class="bg-video hidden" loop muted playsinline>
+    <source src="videos e imagenes/posible fondo.mp4" type="video/mp4">
+  </video>
+
+  <div class="overlay"></div>
+  <div class="scanner"></div>
+
+  <div id="introWrap" class="intro-wrap">
+    <h1 id="title911" class="title-911">911</h1>
+    <button id="pressBtn" class="press-btn" aria-label="Presiona Enter para continuar" style="opacity:0;pointer-events:none">
+      Presiona ENTER para continuar
+    </button>
+  </div>
+
+
+  <!-- AUDIOS -->
+  <audio id="introAudio" preload="auto">
+    <source src="audio/intro.mp3" type="audio/mp3">
+  </audio>
+
+  <audio id="hoverSfx" preload="auto">
+    <source src="audio/seclt.menu.mp3" type="audio/mp3">
+  </audio>
+
+  <audio id="clickSfx" preload="auto">
+    <source src="audio/menu.sonido.mp3" type="audio/mp3">
+  </audio>
+
+  <script src="intro.js"></script>
+</body>
+</html>
